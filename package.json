@@ -1,0 +1,11 @@
+{
+  "name": "rage-prompter-pi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAGE-PROMPTER adapted for the Pi coding agent: skill + extension (SWARMLORD widget, settings panel, sound)",
+  "scripts": {
+    "test": "HOME=$(mktemp -d) bun test tests/",
+    "typecheck": "npx -y -p typescript@5.6.3 tsc --noEmit"
+  }
+}
